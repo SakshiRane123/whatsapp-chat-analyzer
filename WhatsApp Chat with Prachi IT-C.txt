@@ -1,0 +1,1144 @@
+02/12/23, 11:41 am - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. Learn more.
+09/12/23, 2:05 pm - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. Learn more.
+13/04/24, 6:02 am - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. Learn more.
+19/05/24, 9:57 pm - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. Learn more.
+05/08/24, 4:50 pm - Sakshi Rane: Hi
+05/08/24, 4:50 pm - Sakshi Rane: Sakshi Rane here
+05/08/24, 4:50 pm - Sakshi Rane: Tu clg madhe aahes ka
+05/08/24, 4:50 pm - Sakshi Rane: Yaar plz... Mazi pan attendance lav
+02/01/25, 7:12 pm - Prachi IT-C: Hii
+02/01/25, 7:30 pm - Sakshi Rane: Hi
+02/01/25, 7:31 pm - Prachi IT-C: Aik na
+02/01/25, 7:32 pm - Sakshi Rane: Ha
+02/01/25, 7:32 pm - Prachi IT-C: Grp banla ka tuza...????
+02/01/25, 7:35 pm - Sakshi Rane: Nahi
+02/01/25, 7:45 pm - Prachi IT-C: Achaa
+02/01/25, 7:45 pm - Prachi IT-C: Khi decide zlaa ahe kaa tuza grps related
+02/01/25, 7:59 pm - Sakshi Rane: Mi aani prathavita aahe
+01/04/25, 12:46 pm - Sakshi Rane: Hi
+01/04/25, 12:46 pm - Sakshi Rane: Oops ch tut honar aahe ka ga
+01/04/25, 12:47 pm - Prachi IT-C: Msg nhii alaaa ajun
+01/04/25, 12:47 pm - Prachi IT-C: Ma'am cha
+01/04/25, 12:48 pm - Sakshi Rane: Ok
+03/04/25, 11:11 am - Sakshi Rane: CREATE TABLE store(sr INT, NameOfProduct VARCHAR(50), quantity INT, rentPerUnit INT, TotalCost INT, DateOfPurchase DATE, TimeOfPurchase TIME);
+03/04/25, 11:11 am - Sakshi Rane: INSERT INTO store VALUES (1, "Tractor",2,2000,4000,'2025-04-03','10:30:00'),(2,"Harvestor",3,4000,12000,'2025-05-07','11:45:00');
+03/04/25, 11:12 am - Sakshi Rane: SELECT *FROM store;
+03/04/25, 11:13 am - Sakshi Rane: CREATE DATABASE assessment;
+03/04/25, 11:13 am - Prachi IT-C: CREATE TABLE Store (
+    serial_number INT PRIMARY KEY AUTO_INCREMENT,
+    name_of_product VARCHAR(100) NOT NULL,
+    quantity_of_product INT NOT NULL,
+    rate_per_unit DECIMAL(10, 2) NOT NULL,
+    total_cost DECIMAL(10, 2) GENERATED ALWAYS AS (quantity_of_product * rate_per_unit) STORED,
+    date_of_purchase DATE NOT NULL,
+    time_of_purchase TIME NOT NULL
+);
+03/04/25, 11:13 am - Sakshi Rane: USE assessment;
+03/04/25, 11:16 am - Prachi IT-C: CREATE TABLE store (
+    sr INT, 
+    NameOfProduct VARCHAR(50), 
+    quantity INT, 
+    rentPerUnit INT, 
+    TotalCost INT, 
+    DateOfPurchase DATE, 
+    TimeOfPurchase TIME  -- Normal space before TIME
+);
+03/04/25, 11:30 am - Prachi IT-C: WRITE A TRIGGER ON UPDATION OF ANYTHING IN TANLE
+03/04/25, 11:31 am - Sakshi Rane: CREATE TRIGGER after_product_update  
+AFTER UPDATE ON ProductRentals  
+FOR EACH ROW  
+BEGIN  
+    INSERT INTO ProductRentals_Log (SerialNumber, OldProductName, NewProductName, OldQuantity, NewQuantity,  
+                                    OldRentPerUnit, NewRentPerUnit, OldTotalCost, NewTotalCost,  
+                                    OldDateOfPurchase, NewDateOfPurchase, OldTimeOfPurchase, NewTimeOfPurchase,  
+                                    UpdateTimestamp)  
+    VALUES (  
+        OLD.SerialNumber, OLD.ProductName, NEW.ProductName, OLD.Quantity, NEW.Quantity,  
+        OLD.RentPerUnit, NEW.RentPerUnit, OLD.TotalCost, NEW.TotalCost,  
+        OLD.DateOfPurchase, NEW.DateOfPurchase, OLD.TimeOfPurchase, NEW.TimeOfPurchase,  
+        NOW()  
+    );  
+END;
+17/04/25, 3:38 pm - Sakshi Rane: Iot lab madhe Kay zal
+17/04/25, 3:39 pm - Prachi IT-C: Khi  nhii
+17/04/25, 3:39 pm - Prachi IT-C: Report bghitla fkta
+28/04/25, 1:52 pm - Sakshi Rane: Oops maam lab questions pdf send karnar hotya na ga
+28/04/25, 1:52 pm - Sakshi Rane: Tyani nahi kel
+12/05/25, 8:21 pm - Sakshi Rane: Tumhi edai ch poster banvla aahe ka ga
+12/05/25, 8:22 pm - Prachi IT-C: This message was deleted
+12/05/25, 8:22 pm - Prachi IT-C: ho banavla ahee
+12/05/25, 8:23 pm - Prachi IT-C: but ti print nhi kadli
+12/05/25, 8:23 pm - Prachi IT-C: tumhi??
+12/05/25, 8:23 pm - Sakshi Rane: Poster ch template send kar na
+12/05/25, 8:23 pm - Sakshi Rane: Nahi
+12/05/25, 8:23 pm - Prachi IT-C: <Media omitted>
+12/05/25, 8:23 pm - Prachi IT-C: ti print kadyachi ka ga poster chi?
+12/05/25, 8:24 pm - Sakshi Rane: Nahi
+12/05/25, 8:24 pm - Sakshi Rane: Fakt tya link madhe upload karyach
+12/05/25, 8:24 pm - Prachi IT-C: achaaaa
+10/06/25, 7:28 pm - Prachi IT-C: group cha kay scene ahe??
+10/06/25, 8:31 pm - Sakshi Rane: Nahi zala ag ajun
+10/06/25, 8:40 pm - Sakshi Rane: Tu anagha aani Vrushali banvtay na group
+10/06/25, 8:50 pm - Prachi IT-C: Nhii a
+10/06/25, 8:50 pm - Prachi IT-C: Division change zalii
+10/06/25, 8:50 pm - Prachi IT-C: Vrushali chi
+10/06/25, 8:51 pm - Prachi IT-C: Anagha cha group banla
+10/06/25, 8:51 pm - Prachi IT-C: Mhaun tula  vicharla ki tu group karu shakto ka apan asa.??
+10/06/25, 9:09 pm - Sakshi Rane: Pan 3 year la full division madhe group karyacha asto ka batch madhe ch group karyach asto
+10/06/25, 9:10 pm - Prachi IT-C: Jasa sy la hotha na tasach ahee ty la pn
+10/06/25, 9:10 pm - Prachi IT-C: 1st sem la jasa hotha na tasa
+10/06/25, 9:11 pm - Sakshi Rane: Ag mi eka didi la vichral ti mant hoti dhoni sem la batch madhech group banvtat
+10/06/25, 9:11 pm - Sakshi Rane: Ty la common module nast na
+10/06/25, 9:12 pm - Prachi IT-C: Ig batch wise nasel, konala pn gheuu shktoo aapan asa ahee
+10/06/25, 9:12 pm - Prachi IT-C: Ajun khi alaa tr nhi tasa group ch
+10/06/25, 9:13 pm - Prachi IT-C: But asa zalaa tr aapan banavyacha ka group..?
+10/06/25, 9:13 pm - Sakshi Rane: Ha
+10/06/25, 9:13 pm - Prachi IT-C: Ajun tujya olkhicha asel tr bghh
+10/06/25, 9:13 pm - Sakshi Rane: Mazya sobat prathavita pan hoti ag
+10/06/25, 9:14 pm - Prachi IT-C: Aree te thik haii, asa zlaaa tr bghuuu
+10/06/25, 9:14 pm - Sakshi Rane: Ha
+10/06/25, 9:14 pm - Prachi IT-C: Division change nhi zali ka tuzi..?
+10/06/25, 9:14 pm - Sakshi Rane: Kut dist
+10/06/25, 9:15 pm - Prachi IT-C: Attendance chya hyachyat jaun bgh
+10/06/25, 9:15 pm - Prachi IT-C: Site vr
+10/06/25, 9:17 pm - Sakshi Rane: It c
+11/06/25, 9:25 pm - Prachi IT-C: Ajun 2 lokha shodun thev
+11/06/25, 9:25 pm - Prachi IT-C: Asel tr
+11/06/25, 9:25 pm - Prachi IT-C: Mhanje bghu pudhe kasa group banvyacha vgare
+11/06/25, 9:39 pm - Sakshi Rane: Ha
+12/06/25, 7:57 pm - Prachi IT-C: Agaaa
+12/06/25, 7:58 pm - Prachi IT-C: Prathavita chi division   change zali
+12/06/25, 8:18 pm - Sakshi Rane: Ho
+12/06/25, 8:48 pm - Prachi IT-C: Mg group ch kasa karnar .
+.?
+12/06/25, 9:14 pm - Sakshi Rane: Mi 2 mulina vicharal aahe tya udya paryant sangto manalya
+13/06/25, 1:35 pm - Sakshi Rane: You deleted this message
+13/06/25, 1:35 pm - Sakshi Rane: You deleted this message
+13/06/25, 1:35 pm - Sakshi Rane: You deleted this message
+13/06/25, 1:51 pm - Prachi IT-C: Kay g..??
+13/06/25, 1:52 pm - Sakshi Rane: Ag chaitanya la vicharu ka
+13/06/25, 1:52 pm - Prachi IT-C: Kon he..??
+13/06/25, 1:52 pm - Prachi IT-C: Thamb jara rollno chi sheet yeuu de
+13/06/25, 1:52 pm - Sakshi Rane: To first group madhe hota bg toch sagl karat hota
+13/06/25, 1:52 pm - Prachi IT-C: Mgg bghuu
+13/06/25, 1:52 pm - Prachi IT-C: Achaa
+13/06/25, 1:55 pm - Prachi IT-C: Ty ahe na mg jRaa chngla group bghuu
+13/06/25, 1:57 pm - Sakshi Rane: Ag mazya oklkhi che je hote tyache sagyache group zalet
+13/06/25, 2:02 pm - Sakshi Rane: Riddhi la vicharu ka ga
+13/06/25, 2:02 pm - Prachi IT-C: Ticha zalaa ahee grp
+13/06/25, 2:03 pm - Sakshi Rane: Adhichach group continue karnar aahe ka
+13/06/25, 2:06 pm - Prachi IT-C: Samee , mhahun mhante thamb jaraa roll no chi sheet yeu de
+13/06/25, 2:06 pm - Prachi IT-C: Mg bghu
+13/06/25, 2:07 pm - Prachi IT-C: Navin kela ig
+13/06/25, 2:07 pm - Sakshi Rane: Ok
+14/06/25, 8:15 pm - Prachi IT-C: Koni bhetla ka gaa group sathi..?
+14/06/25, 8:23 pm - Sakshi Rane: Chaitanya aahe ag
+14/06/25, 8:24 pm - Sakshi Rane: To karto ag
+14/06/25, 8:24 pm - Sakshi Rane: 2 year la 1 sem madhe mazyach group madhe hota to
+14/06/25, 8:36 pm - Prachi IT-C: Nkiii kaa
+14/06/25, 8:37 pm - Sakshi Rane: Ha
+14/06/25, 8:37 pm - Prachi IT-C: Achaa thik haii
+14/06/25, 8:37 pm - Prachi IT-C: Me mazyaa side che bghitle but group zale
+14/06/25, 8:38 pm - Sakshi Rane: Ha
+26/06/25, 8:59 am - Prachi IT-C: Aaik na
+
+Aapan 3 fix ahee na group mdhee..??
+26/06/25, 9:01 am - Sakshi Rane: Ha
+04/07/25, 6:54 pm - Prachi IT-C: Monday la yenar ahee na clg la..??
+04/07/25, 7:02 pm - Sakshi Rane: Ha
+04/07/25, 10:22 pm - Prachi IT-C: Okayyy
+04/07/25, 10:22 pm - Prachi IT-C: Ani Jr tuza fix asel group cha tr me group banau k..?
+04/07/25, 10:34 pm - Sakshi Rane: Ha
+06/07/25, 4:20 pm - Prachi IT-C: tuza  name nhi kaa sheet mdhe??
+06/07/25, 4:21 pm - Sakshi Rane: Ag fee nahi bharli manun i think
+06/07/25, 4:21 pm - Sakshi Rane: 7 nantar direct 10 aahe roll no
+06/07/25, 4:21 pm - Prachi IT-C: achaa
+06/07/25, 4:22 pm - Prachi IT-C: tula koni bhetlaa ka group mdhe ajun koni chngla??
+06/07/25, 4:22 pm - Sakshi Rane: Nahi
+06/07/25, 4:24 pm - Prachi IT-C: hona khup saare missing ahe
+06/07/25, 6:29 pm - Sakshi Rane: <Media omitted>
+06/07/25, 6:29 pm - Sakshi Rane: 8 to 37 tuz koni friend aahe ka
+06/07/25, 6:30 pm - Prachi IT-C: madhle madhle aheee pn tyacha group zala ahee
+06/07/25, 6:31 pm - Sakshi Rane: Ha na
+06/07/25, 6:31 pm - Prachi IT-C: Mulan madhun koni ahee ka bghyala lage
+06/07/25, 6:31 pm - Sakshi Rane: Bagu udya Kay hotay
+06/07/25, 6:31 pm - Prachi IT-C: lagel*
+06/07/25, 6:31 pm - Sakshi Rane: Ha
+06/07/25, 6:32 pm - Prachi IT-C: ti prachi salunke vagare tyacha group zala ahe ka
+06/07/25, 6:32 pm - Sakshi Rane: Ho
+06/07/25, 6:33 pm - Sakshi Rane: Udya maam Kay manatayet Kay mahiti
+06/07/25, 6:33 pm - Prachi IT-C: ti sirani takleli sheet bghuu koni kasa group banavle te
+06/07/25, 6:33 pm - Sakshi Rane: Batch madhech karyala sangtil ka full division madhe
+06/07/25, 6:33 pm - Prachi IT-C: full division mdhee karyache group
+06/07/25, 6:34 pm - Prachi IT-C: asa batch madhe kela tr bhetel mhana pn thoda mushkil aahe
+06/07/25, 6:34 pm - Sakshi Rane: Maam manat aahet na batch madhe karyache manun
+06/07/25, 6:34 pm - Sakshi Rane: Ha
+06/07/25, 6:34 pm - Prachi IT-C: each group of 5 students 
+for only Monday - follow batch as per roll no.
+tuesday ko maam interact karegi and she is thinking that students will not choose batch as per their choice they have to follow roll no. wise batch.
+but we can choose group members from whole division.
+we will convince ma’am on tuesday
+06/07/25, 6:34 pm - Prachi IT-C: msg bgh
+06/07/25, 6:35 pm - Sakshi Rane: Ha
+06/07/25, 6:35 pm - Prachi IT-C: bhai mala tension aala gg
+06/07/25, 6:35 pm - Prachi IT-C: 😭😭
+06/07/25, 6:35 pm - Sakshi Rane: Nahi ga
+06/07/25, 6:35 pm - Sakshi Rane: Kahi nahi
+06/07/25, 6:35 pm - Prachi IT-C: bhaii group chngla havaa
+06/07/25, 6:35 pm - Prachi IT-C: ani saglee kaam karnare have
+06/07/25, 6:35 pm - Sakshi Rane: Ha hoil
+06/07/25, 6:35 pm - Sakshi Rane: Udya karu kahitari
+06/07/25, 6:36 pm - Sakshi Rane: Chaitanya karto ag
+06/07/25, 6:37 pm - Prachi IT-C: karan hya velass project la jyastha weightage ahe bhai
+06/07/25, 6:37 pm - Prachi IT-C: tya mulee chngle karyala lagel
+06/07/25, 6:37 pm - Sakshi Rane: Ha
+06/07/25, 6:43 pm - Prachi IT-C: tya sheet mdhe name takun dyacha ka
+06/07/25, 6:43 pm - Prachi IT-C: patkan
+06/07/25, 6:47 pm - Sakshi Rane: Tak tak
+06/07/25, 6:47 pm - Sakshi Rane: 3 group madhe
+06/07/25, 6:48 pm - Sakshi Rane: Takti ka taku
+06/07/25, 6:49 pm - Prachi IT-C: tak tak
+06/07/25, 6:49 pm - Sakshi Rane: Tuz name tak br
+06/07/25, 6:50 pm - Prachi IT-C: Prachi Shirode
+06/07/25, 6:53 pm - Prachi IT-C: sakshi aaplya kade ek chngla group yeu shkto
+06/07/25, 6:53 pm - Prachi IT-C: pn fkta 2 jan
+06/07/25, 6:53 pm - Sakshi Rane: Yaar mi chaitanya la sangital aahe
+06/07/25, 6:54 pm - Sakshi Rane: Konacha
+06/07/25, 6:54 pm - Prachi IT-C: nhii g santtee
+06/07/25, 6:54 pm - Prachi IT-C: change nhi karyachaa
+06/07/25, 6:54 pm - Prachi IT-C: sangte udyaa
+06/07/25, 6:54 pm - Sakshi Rane: Ha
+06/07/25, 6:54 pm - Prachi IT-C: yenar ahee na tu udyaa
+06/07/25, 6:55 pm - Sakshi Rane: Ha
+06/07/25, 7:03 pm - Sakshi Rane: Ye yaar koni aahe ka
+06/07/25, 7:03 pm - Sakshi Rane: Mala tar kohich kalat nahiye <This message was edited>
+06/07/25, 7:13 pm - Prachi IT-C: eka mukga ahee
+06/07/25, 7:13 pm - Prachi IT-C: toh ektach ahe
+06/07/25, 7:13 pm - Sakshi Rane: Kon kon
+06/07/25, 7:13 pm - Sakshi Rane: Changla aahe ka
+06/07/25, 7:14 pm - Prachi IT-C: krupal warale
+06/07/25, 7:15 pm - Sakshi Rane: Tyachi height aahe na
+06/07/25, 7:15 pm - Sakshi Rane: To ka
+06/07/25, 7:16 pm - Prachi IT-C: kay mhiti gg
+06/07/25, 7:16 pm - Prachi IT-C: kon ahee
+06/07/25, 7:16 pm - Prachi IT-C: tula mhiti ahe ka
+06/07/25, 7:18 pm - Sakshi Rane: Nahi
+06/07/25, 7:18 pm - Prachi IT-C: toh batch 1 madhech ahe vatta
+06/07/25, 7:18 pm - Sakshi Rane: Nahi ga
+06/07/25, 7:19 pm - Prachi IT-C: mg
+06/07/25, 7:20 pm - Sakshi Rane: Mala mahiti aahe pan confirm nahi toch aahe ka
+06/07/25, 7:20 pm - Sakshi Rane: Pan to karto ag
+06/07/25, 7:21 pm - Sakshi Rane: Jar toch asel na tar tyala vicharu
+06/07/25, 7:21 pm - Prachi IT-C: Photo ahe ka
+06/07/25, 7:21 pm - Prachi IT-C: ..?
+06/07/25, 7:21 pm - Sakshi Rane: Nahi
+06/07/25, 7:28 pm - Prachi IT-C: Lavanya vicharte
+06/07/25, 7:28 pm - Prachi IT-C: Group mdhe jaga ahe ka
+06/07/25, 7:28 pm - Sakshi Rane: Ho ho aahe na
+06/07/25, 7:29 pm - Sakshi Rane: Ye ye man tila
+06/07/25, 7:29 pm - Prachi IT-C: Agaa pn
+06/07/25, 7:29 pm - Prachi IT-C: Ti avdha yet nhi
+06/07/25, 7:29 pm - Prachi IT-C: Clg la
+06/07/25, 7:29 pm - Sakshi Rane: Are
+06/07/25, 7:29 pm - Prachi IT-C: Me aikla asa
+06/07/25, 7:29 pm - Sakshi Rane: Mg Kay karyach
+06/07/25, 7:29 pm - Prachi IT-C: Kay snaguu
+06/07/25, 7:30 pm - Sakshi Rane: Bg tu
+06/07/25, 7:30 pm - Sakshi Rane: Tichya sobat ti Rutuja yet asel tar bg br
+06/07/25, 7:31 pm - Sakshi Rane: Tyacha group complete nahi zala
+06/07/25, 7:32 pm - Prachi IT-C: Haa thamb vicharte
+06/07/25, 8:00 pm - Prachi IT-C: Aik na
+06/07/25, 8:00 pm - Prachi IT-C: Malaa vattta aheee apaan lavanya chya group mdhe java
+06/07/25, 8:00 pm - Prachi IT-C: 2 lokha
+06/07/25, 8:06 pm - Sakshi Rane: Chaitanya la Kay sangu
+06/07/25, 8:06 pm - Sakshi Rane: Lavanya aani Rutuja yet aahet ka bg ki
+06/07/25, 8:07 pm - Sakshi Rane: I think Ayush to pratham cha friend aahe na tyala tyachya group madhe jayla sanga na <This message was edited>
+06/07/25, 8:08 pm - Prachi IT-C: Lavanya aani ayush yeil
+06/07/25, 8:08 pm - Prachi IT-C: Rutuja nhi
+06/07/25, 8:08 pm - Sakshi Rane: Ayush karto ka
+06/07/25, 8:08 pm - Prachi IT-C: Chalel ka asa
+06/07/25, 8:08 pm - Prachi IT-C: Malaa nhi mhiti
+06/07/25, 8:08 pm - Prachi IT-C: Na
+06/07/25, 8:08 pm - Prachi IT-C: Udyaa bghuuu tyalaa
+06/07/25, 8:08 pm - Sakshi Rane: Are yaar
+06/07/25, 8:08 pm - Sakshi Rane: Ha
+06/07/25, 8:08 pm - Prachi IT-C: LinkedIn vr bgh tr
+06/07/25, 8:08 pm - Sakshi Rane: Aata confirm nako karu
+06/07/25, 8:08 pm - Prachi IT-C: Nhiii
+06/07/25, 8:09 pm - Prachi IT-C: Udyaa sangel
+06/07/25, 8:09 pm - Prachi IT-C: Asa boli
+06/07/25, 8:35 pm - Prachi IT-C: Nhitr me lavanya ani ayush la gheuu
+06/07/25, 8:38 pm - Sakshi Rane: Tu Tyanchya group madhe jati ka
+06/07/25, 8:38 pm - Prachi IT-C: Agaa 4 ch ahee
+06/07/25, 8:38 pm - Prachi IT-C: Me nhi jaat ahee
+06/07/25, 8:38 pm - Prachi IT-C: Tyanna aapan gheuu asa mhnate gg
+06/07/25, 8:38 pm - Prachi IT-C: Mhanje aapla 5 lokancha houn jael
+06/07/25, 8:39 pm - Prachi IT-C: Rutuja cha scene asa ahe ki ti tichya Pahilya group mdhe jyacha mhnate ahe
+06/07/25, 8:39 pm - Sakshi Rane: Ok
+06/07/25, 8:40 pm - Sakshi Rane: Aaj nako udya sang confirm
+06/07/25, 8:40 pm - Prachi IT-C: Brr thik aheee
+06/07/25, 8:40 pm - Prachi IT-C: Bghuu udyaa
+06/07/25, 8:42 pm - Prachi IT-C: Bhaii Sakshi mala tension aala g
+06/07/25, 8:42 pm - Prachi IT-C: Group xh
+06/07/25, 8:42 pm - Prachi IT-C: Ch*
+06/07/25, 8:45 pm - Sakshi Rane: Ag nahi
+06/07/25, 8:45 pm - Sakshi Rane: Jar batch madhe asel na maam manali na batch madhe karyach
+06/07/25, 8:45 pm - Sakshi Rane: Tar tula shardul mahiti aahe ka
+06/07/25, 8:46 pm - Sakshi Rane: To aani Tyacha friend aahe to yeil aplya group amdhe
+06/07/25, 8:46 pm - Sakshi Rane: Tyachya msg aalela
+06/07/25, 8:46 pm - Prachi IT-C: kon gg
+06/07/25, 8:46 pm - Sakshi Rane: Aani jar maam full division madhe karyala sangital tar ti lavanya aani aayush aahet
+06/07/25, 8:47 pm - Prachi IT-C: kaam karto ka
+06/07/25, 8:47 pm - Prachi IT-C: ??
+06/07/25, 8:48 pm - Sakshi Rane: <Media omitted>
+06/07/25, 8:48 pm - Sakshi Rane: Ha
+06/07/25, 8:48 pm - Prachi IT-C: Kdhi disla tr nhii
+06/07/25, 8:52 pm - Prachi IT-C: Hyachaa pahila group konta hotha..??
+06/07/25, 8:53 pm - Sakshi Rane: 2 year 1 sem riddhi sobat hota
+06/07/25, 8:53 pm - Prachi IT-C: Riddhi la vicharla ka tuu
+06/07/25, 8:54 pm - Prachi IT-C: kasa ahe kaam karyala vagare
+06/07/25, 8:54 pm - Sakshi Rane: Nahi
+06/07/25, 8:55 pm - Prachi IT-C: vichraun bgh na ekda
+06/07/25, 8:56 pm - Sakshi Rane: Ha
+07/07/25, 8:52 am - Sakshi Rane: You deleted this message
+07/07/25, 4:08 pm - Sakshi Rane: Kay zal ga
+07/07/25, 4:09 pm - Prachi IT-C: Aajun khi boli nhii tiii
+07/07/25, 4:12 pm - Prachi IT-C: Bhaii saglyanche grp Banta ahee gg
+07/07/25, 4:13 pm - Sakshi Rane: Rutuja la call kar na
+07/07/25, 4:13 pm - Prachi IT-C: Rutuja pn Patkan  sangath nhii
+07/07/25, 4:13 pm - Sakshi Rane: Ja man arya chya group madhe
+07/07/25, 4:13 pm - Prachi IT-C: Aatach aali tiii
+07/07/25, 4:13 pm - Prachi IT-C: Hostel vr
+07/07/25, 4:13 pm - Prachi IT-C: Ti boli sangte thodya velyat
+07/07/25, 4:13 pm - Sakshi Rane: 10 min ni ja yaar
+07/07/25, 4:14 pm - Prachi IT-C: Akkal nhii bhaii, bhetto ahee chngla group trr rahava na
+07/07/25, 4:14 pm - Prachi IT-C: 🫩🫠
+07/07/25, 4:14 pm - Sakshi Rane: Ha na
+07/07/25, 4:16 pm - Sakshi Rane: Tila man lavkar sang tuzya mule kahi karta yet nahiye
+07/07/25, 5:38 pm - Sakshi Rane: Kay zal tich
+07/07/25, 5:38 pm - Sakshi Rane: Sagyache zalet groups yaar
+07/07/25, 5:38 pm - Sakshi Rane: Apla aani tyanchach rahila aahe
+07/07/25, 6:15 pm - Prachi IT-C: Bhaii me call kela hoth
+07/07/25, 6:15 pm - Prachi IT-C: Ataaa
+07/07/25, 6:15 pm - Prachi IT-C: Ti rutuja mule thambla ahe
+07/07/25, 6:15 pm - Prachi IT-C: 😭😭😭
+07/07/25, 6:29 pm - Sakshi Rane: Call kar yaar
+07/07/25, 6:31 pm - Prachi IT-C: +91 82087 93105
+07/07/25, 6:40 pm - Sakshi Rane: batch 1 madhe ch jaych
+07/07/25, 6:47 pm - Sakshi Rane: Ti batch 2 manali tari batch 1 madhech jaych
+07/07/25, 6:48 pm - Sakshi Rane: Tu ekda aayush sobat bolun bg na
+07/07/25, 6:57 pm - Sakshi Rane: Batch 1 chan aahe man na
+07/07/25, 7:08 pm - Prachi IT-C: Haanaaa
+07/07/25, 7:08 pm - Prachi IT-C: Bhaiiii
+07/07/25, 7:08 pm - Sakshi Rane: Takl lavanya aani aayush ni name sheet madhe
+07/07/25, 7:09 pm - Prachi IT-C: 🥳🥳🥳
+07/07/25, 7:09 pm - Prachi IT-C: Batch 1 mdhech na
+07/07/25, 7:09 pm - Sakshi Rane: Ho
+07/07/25, 7:09 pm - Prachi IT-C: Thik ahee
+07/07/25, 7:09 pm - Prachi IT-C: Bghu mg
+07/07/25, 7:13 pm - Sakshi Rane: Lavanya cha call aalela ti manat aahe aplya group madhe yenar manun
+07/07/25, 7:15 pm - Prachi IT-C: Haaa
+07/07/25, 7:15 pm - Prachi IT-C: Chaitanya la add kr
+07/07/25, 8:15 pm - Prachi IT-C: cummins la registered krun deuu
+07/07/25, 8:15 pm - Prachi IT-C: mala ti registration link share kr na
+07/07/25, 8:15 pm - Prachi IT-C: bio mdhe je Hothi ti
+07/07/25, 8:18 pm - Sakshi Rane: Ag registration kartana I think project prototype pan submit karyacha aahe
+07/07/25, 8:18 pm - Sakshi Rane: Udya clg madhe bgu
+07/07/25, 8:18 pm - Prachi IT-C: ho kaaa
+07/07/25, 8:18 pm - Sakshi Rane: Ha
+07/07/25, 10:29 pm - Prachi IT-C: Udyaaa 1 laaa yeeeee
+07/07/25, 10:29 pm - Prachi IT-C: Ani ideas shodun  thev hyachya related
+07/07/25, 10:30 pm - Prachi IT-C: Mg tu me vrushali gheuuu
+07/07/25, 10:30 pm - Prachi IT-C: But ideas shodhun thev ani udyaa bhetuu vrushali sobat bolun gheu mg
+08/07/25, 11:24 am - Sakshi Rane: Sp chya group madhe pan names takyache ka
+08/07/25, 11:25 am - Prachi IT-C: takun de
+08/07/25, 11:25 am - Prachi IT-C: copy paste krun
+08/07/25, 11:52 am - Prachi IT-C: Clg la yenar ahe ka
+08/07/25, 11:53 am - Sakshi Rane: Nahi ga
+08/07/25, 11:56 am - Prachi IT-C: This message was deleted
+08/07/25, 11:56 am - Prachi IT-C: Kbrr*
+08/07/25, 1:01 pm - Prachi IT-C: Me aaikla aaj kuldeep cp che topic discuss karyala lavnar ahee
+08/07/25, 1:02 pm - Sakshi Rane: Lab la yate
+08/07/25, 1:03 pm - Sakshi Rane: Fakt sodyala lavt aahe
+08/07/25, 1:16 pm - Prachi IT-C: Ataa pn aali tri chalel
+08/07/25, 2:11 pm - Sakshi Rane: Kay decide karnar aahe ti
+08/07/25, 2:11 pm - Sakshi Rane: Kahi change karu nako aa batch 1 ch thev
+08/07/25, 2:11 pm - Sakshi Rane: Yaar mi yeyla pahije hot aaj
+08/07/25, 2:12 pm - Sakshi Rane: Lab la yate
+08/07/25, 2:14 pm - Prachi IT-C: Bhaiii
+08/07/25, 2:14 pm - Prachi IT-C: Roz yet jaaa
+08/07/25, 2:14 pm - Prachi IT-C: Important aheee
+08/07/25, 2:14 pm - Prachi IT-C: Cp topics decide hothil aata
+08/07/25, 2:14 pm - Prachi IT-C: Group I'd change karnar ahee ti
+08/07/25, 2:44 pm - Prachi IT-C: Clg la aaata  yete kaa..???
+08/07/25, 2:45 pm - Sakshi Rane: Ka ga
+08/07/25, 2:45 pm - Sakshi Rane: Kay zal
+08/07/25, 2:45 pm - Prachi IT-C: Khi nhii gg
+08/07/25, 2:45 pm - Prachi IT-C: Topics bghitle asthe
+08/07/25, 2:45 pm - Prachi IT-C: Break ahe tr
+08/07/25, 2:45 pm - Sakshi Rane: Maam Kay manali
+08/07/25, 2:45 pm - Prachi IT-C: Asa pn lab aheee 4 laa
+08/07/25, 2:46 pm - Prachi IT-C: Aaj denar ahee group id
+08/07/25, 2:46 pm - Sakshi Rane: Yate yate
+08/07/25, 2:46 pm - Sakshi Rane: 30 min madhe
+08/07/25, 2:47 pm - Prachi IT-C: Brrrr
+08/07/25, 2:47 pm - Prachi IT-C: Mee entc common area mdhe baste
+08/07/25, 4:26 pm - Sakshi Rane: AI-Assisted Debugger for C/C++ Segmentation Fault Detection
+08/07/25, 4:55 pm - Sakshi Rane: https://youtu.be/EOZCWyc9hqY?si=8mj5PqDPdTVjQkvu
+08/07/25, 7:27 pm - Prachi IT-C: Khii ideas ahee ka tujya kdee
+08/07/25, 7:27 pm - Prachi IT-C: Cummins sathi
+08/07/25, 7:27 pm - Prachi IT-C: Asel tr sangg
+08/07/25, 9:51 pm - Prachi IT-C: ..?
+08/07/25, 10:06 pm - Sakshi Rane: Nahi kadle ag idea
+09/07/25, 9:36 am - Prachi IT-C: Clg la yetee kaaa aaaj
+09/07/25, 9:47 am - Sakshi Rane: Ha
+09/07/25, 8:26 pm - Prachi IT-C: sakshiiii aikkk naaa
+09/07/25, 8:26 pm - Prachi IT-C: te tech Mahindra cha mail bghitla ka tuu
+09/07/25, 8:35 pm - Prachi IT-C: https://chatgpt.com/share/686e3746-ba68-8011-a3a1-8ca0da91666c
+09/07/25, 9:25 pm - Sakshi Rane: Internshala cha mail aala ahe ka ga tula
+09/07/25, 9:25 pm - Sakshi Rane: Verify karyasathi
+09/07/25, 9:25 pm - Prachi IT-C: kasla
+09/07/25, 9:25 pm - Sakshi Rane: You deleted this message
+09/07/25, 9:43 pm - Prachi IT-C: kay ahee hai
+09/07/25, 9:45 pm - Sakshi Rane: Kay nay ga
+09/07/25, 9:45 pm - Sakshi Rane: Asch
+10/07/25, 9:56 am - Sakshi Rane: Aaj os ch lec vierp varti dist nahiye vatat
+10/07/25, 9:57 am - Sakshi Rane: Tuesday la shift zal aahe
+10/07/25, 9:57 am - Prachi IT-C: pdf mdhe ahee
+10/07/25, 9:59 am - Sakshi Rane: Vierp varti dist nahiye
+10/07/25, 10:04 am - Prachi IT-C: pdf nusnar ch lecture hothaa
+10/07/25, 10:04 am - Prachi IT-C: ig
+10/07/25, 10:04 am - Prachi IT-C: kay mhiti mgg
+10/07/25, 10:42 am - Prachi IT-C: Yete na clg la
+10/07/25, 10:46 am - Sakshi Rane: Mi nahi yet
+10/07/25, 10:49 am - Prachi IT-C: Ka ga
+10/07/25, 11:42 am - Prachi IT-C: Community group join krr
+11/07/25, 9:56 am - Sakshi Rane: Tu clg la geli asel tar last beanch varti bas aa
+14/07/25, 6:49 pm - Prachi IT-C: 8 la meet gheyachi ahe chale ka
+14/07/25, 9:27 pm - Sakshi Rane: Ag mi baher gelele aata 10:30 la gheychi ka
+15/07/25, 8:18 am - Prachi IT-C: Clg la ye
+15/07/25, 8:18 am - Prachi IT-C: Sangtee saglaa
+15/07/25, 8:19 am - Sakshi Rane: Mi 2 vasta yeyil
+15/07/25, 8:20 am - Sakshi Rane: Maz fee cha issue Yetoy Mazi attendance pan nahi lagnar
+15/07/25, 8:20 am - Prachi IT-C: Student section la nhi geli ka
+15/07/25, 8:20 am - Sakshi Rane: Gelele
+15/07/25, 8:20 am - Sakshi Rane: Fee bharli aahe
+15/07/25, 8:20 am - Sakshi Rane: Pan subject registration hot nahiye
+15/07/25, 8:21 am - Prachi IT-C: Attendance manually det jaa
+15/07/25, 8:21 am - Prachi IT-C: Teachers laavta nnater
+15/07/25, 8:47 am - Sakshi Rane: Yete mi clg la 10 la
+15/07/25, 9:40 am - Prachi IT-C: Yeee mggg
+15/07/25, 12:01 pm - Sakshi Rane: 
+15/07/25, 12:02 pm - Sakshi Rane: 
+15/07/25, 12:04 pm - Prachi IT-C: 
+15/07/25, 1:06 pm - Sakshi Rane: 
+15/07/25, 1:07 pm - Sakshi Rane: Hi
+15/07/25, 1:07 pm - Sakshi Rane: Kut aahes ga
+16/07/25, 1:15 pm - Sakshi Rane: <Media omitted>
+16/07/25, 4:27 pm - Sakshi Rane: Aik na
+16/07/25, 4:27 pm - Sakshi Rane: Apan Cummins sathi project naki Kay kartoy sang na
+16/07/25, 4:27 pm - Sakshi Rane: Thodi discription sang na
+16/07/25, 4:35 pm - Prachi IT-C: Here's a strong, **practical solution** you can propose for that hackathon problem statement:
+
+---
+
+## ✅ **Solution Name: FinBridge – Unified Platform for Financial Inclusion & Literacy**
+
+---
+
+## 🧠 **Core Idea:**
+
+**"A multilingual mobile and web platform that helps underserved users access financial services, learn digital money skills, and use secure digital payments – all with AI-powered simplicity."**
+
+---
+
+## 💡 Key Features:
+
+### 1. **AI-Powered Financial Literacy Bot**
+
+* Multilingual chatbot (English + regional languages)
+* Explains **banking**, **UPI**, **insurance**, **loans**, and **savings**
+* Includes **gamified quizzes** and **real-world scenarios**
+* **Voice-based interface** for non-literate users
+
+### 2. **Smart Onboarding to Digital Payments**
+
+* Step-by-step guided setup for **UPI**, **wallets**, and **bank accounts**
+* Integrates with **Digilocker**, **Aadhaar**, and **PAN** for KYC
+* Includes **fraud detection tips** and **payment simulator**
+
+### 3. **Micro-Savings & Lending Assistant**
+
+* Auto-roundup feature: saves spare change from digital purchases
+* Tracks income/expenses visually for gig workers and small vendors
+* Connects users to **microloan** options from verified NBFCs and MFIs
+
+### 4. **Secure QR & Voice Payments**
+
+* Offline-capable **audio QR system**: scan or play a sound for payment
+* **Voice-authenticated PIN** for secure payments (for visually impaired or illiterate users)
+
+### 5. **Community Financial Network**
+
+* Local agents onboarded as **financial educators** and support partners
+* Leaderboards and rewards for literacy, usage, and community referrals
+
+---
+
+## 🛠️ Tech Stack:
+
+| Layer       | Tools                                                |
+| ----------- | ---------------------------------------------------- |
+| Frontend    | React Native (Mobile), React.js (Web), Tailwind      |
+| Backend     | Node.js / Flask                                      |
+| AI          | OpenAI for NLP, HuggingFace for regional translation |
+| Payments    | UPI APIs (Razorpay, PhonePe, Paytm), NPCI sandbox    |
+| OCR & Voice | Google Cloud Vision & Text-to-Speech APIs            |
+| Database    | Firebase or MongoDB                                  |
+| Hosting     | Firebase, AWS Lambda, Vercel                         |
+
+---
+
+## 🌍 Target Audience:
+
+* Low-income groups (rural + urban)
+* First-time digital users
+* Women-led SHGs (Self Help Groups)
+* Gig economy workers
+* MSMEs and informal vendors
+
+---
+
+## 🔐 Security Focus:
+
+* Role-based access
+* End-to-end encrypted transactions
+* Fraud alert system using ML (e.g., detecting phishing/suspicious links)
+
+---
+
+## 📊 Impact Goals:
+
+* Increase in UPI adoption among unbanked users
+* 60% improvement in financial literacy after using the app
+* 40% more microloans accessed by gig workers
+
+---
+
+## 🚀 Future Add-ons:
+
+* Integration with ONDC for digital commerce
+* Digital credit score building via payment behavior
+* Voice-only interface for Bharat-feature phones using IVR
+
+---
+
+Let me know if you want a **pitch deck**, **UI screens**, or **prototype code** for this.
+17/07/25, 10:01 am - Prachi IT-C: Aaik naa
+17/07/25, 10:01 am - Prachi IT-C: Prototype banavyaala gheee
+17/07/25, 10:01 am - Prachi IT-C: Me link share krte
+17/07/25, 10:01 am - Prachi IT-C: https://lovable.dev/projects/bd43dfdd-b36d-425c-b0c0-cb7154b42822
+17/07/25, 10:02 am - Prachi IT-C: https://www.figma.com/design/X4Z9p3ePWPwivweP6fnXLW/Fintech?node-id=0-1&t=9Xg9EvsdhxpWRdNH-1
+17/07/25, 10:03 am - Prachi IT-C: Hyachyat banav prototype  I phone 16 wali frame ghe
+17/07/25, 10:04 am - Prachi IT-C: Hyachyatun bghun krrr , colours vagare takle nhii tri Chaltil,  bass prototype banaun thev
+17/07/25, 12:58 pm - Prachi IT-C: Clg la yete na
+17/07/25, 1:00 pm - Sakshi Rane: Nahi ag
+17/07/25, 5:42 pm - Prachi IT-C: protoype banavla ka khi?
+17/07/25, 5:57 pm - Sakshi Rane: Nahi ag
+17/07/25, 5:57 pm - Sakshi Rane: Sandhyakali banavte
+18/07/25, 10:34 am - Sakshi Rane: Maam ni form takla aahe te solve karyacha aahe ka ga
+18/07/25, 10:34 am - Prachi IT-C: Haaaa
+18/07/25, 9:59 pm - Sakshi Rane: Mala konte pages karyache aaht ga
+18/07/25, 10:00 pm - Sakshi Rane: Aaj clg madhe Kay Kay zal ga
+18/07/25, 10:03 pm - Prachi IT-C: https://lovable.dev/projects/bd43dfdd-b36d-425c-b0c0-cb7154b42822
+18/07/25, 10:03 pm - Prachi IT-C: thamb sangtee
+18/07/25, 10:03 pm - Prachi IT-C: 3 pages zalee, me aata send money  mdhe je pages ahee te karteee
+18/07/25, 10:04 pm - Prachi IT-C: tu transfer history madhle krrr
+18/07/25, 10:04 pm - Sakshi Rane: Ok
+19/07/25, 3:03 pm - Sakshi Rane: Correct banavtey na ga
+19/07/25, 3:03 pm - Sakshi Rane: Tu ajun kahi mazya pages madhe nit kar aa plz...
+19/07/25, 3:04 pm - Sakshi Rane: Mala yevd yet nahi
+19/07/25, 3:05 pm - Prachi IT-C: aree ho ho
+19/07/25, 3:05 pm - Prachi IT-C: tuu krrr
+19/07/25, 3:05 pm - Prachi IT-C: khi vatlaa tr me nit karun gheil
+19/07/25, 3:45 pm - Sakshi Rane: Ajun ek page create kar ga
+19/07/25, 3:47 pm - Prachi IT-C: haa
+22/07/25, 4:17 pm - Sakshi Rane: Board cha photo kadun send kar ga
+26/07/25, 12:23 pm - Sakshi Rane: Apla wt cp cha topic final kela aahe ka ga
+26/07/25, 12:23 pm - Prachi IT-C: nhiii aajun
+26/07/25, 12:24 pm - Prachi IT-C: shodhun thev topic
+26/07/25, 12:24 pm - Sakshi Rane: Ha
+26/07/25, 12:24 pm - Prachi IT-C: toh sir ch Rahat nhii cabin mdhee aapan tri kay karnar
+26/07/25, 12:24 pm - Sakshi Rane: Ha na
+26/07/25, 12:24 pm - Prachi IT-C: ani gelo tri mhantoo nanter yaa
+26/07/25, 12:24 pm - Sakshi Rane: Msg karyacha ka
+26/07/25, 12:26 pm - Prachi IT-C: topic tr shodyala lagel aata
+26/07/25, 12:40 pm - Prachi IT-C: AI-Based Dynamic Keyboard Layout Adjuster
+26/07/25, 12:40 pm - Prachi IT-C: haa topic bghh ekda
+26/07/25, 12:42 pm - Sakshi Rane: Changla aahe ga
+26/07/25, 12:42 pm - Sakshi Rane: Ekda ayush la tak br
+26/07/25, 1:06 pm - Prachi IT-C: haa takla ahee
+26/07/25, 2:21 pm - Sakshi Rane: Tumi sirana bhetla ka
+26/07/25, 2:21 pm - Sakshi Rane: Edai chya
+26/07/25, 2:22 pm - Prachi IT-C: hooo
+26/07/25, 2:23 pm - Prachi IT-C: tyani resume magitla ahee
+26/07/25, 2:23 pm - Prachi IT-C: tula phone lavla hotha me but lagla nhi
+26/07/25, 2:23 pm - Sakshi Rane: Kadhi
+26/07/25, 2:23 pm - Prachi IT-C: aplyala lavkrr sodla tevhaa
+26/07/25, 2:24 pm - Prachi IT-C: lab chya velas
+26/07/25, 2:24 pm - Sakshi Rane: Yaar Kay tu
+26/07/25, 2:24 pm - Prachi IT-C: tuza phone kdhi lagtoo
+26/07/25, 2:24 pm - Prachi IT-C: 😂😭
+26/07/25, 2:24 pm - Prachi IT-C: me ani Aayush tr thamblo hothi
+26/07/25, 2:24 pm - Prachi IT-C: hotho
+26/07/25, 2:25 pm - Sakshi Rane: 
+26/07/25, 2:26 pm - Sakshi Rane: Teva mala prathavita ni pan phone kela teva lagla ga
+26/07/25, 2:26 pm - Sakshi Rane: Kaskay
+26/07/25, 2:30 pm - Prachi IT-C: agaa mala kay mhtii kaskyaa laglaaaaa bhaiii
+26/07/25, 2:31 pm - Prachi IT-C: ani mhiti ahee group ch kaam ahe tr saglyani jyacha asthaaa
+26/07/25, 2:31 pm - Prachi IT-C: pnn aata tuza phone laglaa nhi mazi chuk nhi naa, ani Lavanya navthi tevhaaa
+26/07/25, 5:49 pm - Prachi IT-C: Chaitanya la sanggg resume takayalaa
+26/07/25, 6:06 pm - Sakshi Rane: Ha
+26/07/25, 6:42 pm - Sakshi Rane: Chaitanya manat aahe udya pathavl tar chalel ka
+26/07/25, 6:42 pm - Sakshi Rane: To aata baher aahe
+30/07/25, 10:56 pm - Prachi IT-C: sakshi
+01/08/25, 3:05 pm - Prachi IT-C: https://chatgpt.com/share/688c8770-dd34-8001-93c0-459ab20d59fd
+01/08/25, 3:14 pm - Sakshi Rane: <Media omitted>
+03/08/25, 10:13 pm - Prachi IT-C: SP chi assignment Zali kaa
+03/08/25, 10:13 pm - Prachi IT-C: ??
+03/08/25, 10:59 pm - Sakshi Rane: nahi
+03/08/25, 11:07 pm - Prachi IT-C: te input output kay gheyacha hotha lexical analyisi sathi athavta ahe ka tula
+03/08/25, 11:07 pm - Sakshi Rane: <Media omitted>
+04/08/25, 9:38 pm - Sakshi Rane: Sp chi assignment zali ka ga
+04/08/25, 9:49 pm - Prachi IT-C: Hoo
+04/08/25, 9:51 pm - Sakshi Rane: Send kar na plz...
+04/08/25, 9:51 pm - Prachi IT-C: ha
+04/08/25, 9:51 pm - Prachi IT-C: <Media omitted>
+04/08/25, 9:51 pm - Prachi IT-C: <Media omitted>
+09/08/25, 11:52 pm - Sakshi Rane: OS chi assignment s nd kar na plz...
+09/08/25, 11:52 pm - Sakshi Rane: Mi baher gele hota ag
+09/08/25, 11:53 pm - Prachi IT-C: Kontiiii <This message was edited>
+09/08/25, 11:53 pm - Sakshi Rane: Doni
+09/08/25, 11:54 pm - Prachi IT-C: <Media omitted>
+09/08/25, 11:54 pm - Prachi IT-C: <Media omitted>
+09/08/25, 11:54 pm - Prachi IT-C: <Media omitted>
+17/08/25, 3:12 pm - Sakshi Rane: Table madhe Kay Kay content pahije ga
+17/08/25, 3:19 pm - Prachi IT-C: <Media omitted>
+17/08/25, 3:20 pm - Prachi IT-C: results chya under tables kadle ani graph pn ahe
+17/08/25, 4:58 pm - Sakshi Rane: Table che columns increase hotayet ag
+18/08/25, 3:35 pm - Sakshi Rane: https://chatgpt.com/share/68a2fadf-8068-8007-acef-713859e202f9
+18/08/25, 4:48 pm - Prachi IT-C: graph TD
+    %% -- User Session Start --
+    A[User Session Starts<br/>- Login Time<br/>- User Email] --> B;
+
+    %% -- Endpoint (User's Device) --
+    subgraph Endpoint (User's Device - All Processing is Local)
+        direction LR
+        
+        B(Data Collection Agent);
+        style B fill:#d4edda,stroke:#155724
+        B --- B_details(<b>Monitors:</b><br/>- Keyboard API Hooks<br/>- Process Injections<br/>- Clipboard Access<br/>- Suspicious Network Usage);
+        B_details -.-> C;
+
+        C(Data Processing & Feature Extraction);
+        style C fill:#fff3cd,stroke:#856404
+        C --- C_details(<b>Actions:</b><br/>- Cleans raw logs<br/>- Converts events to numerical features<br/>- Uses pandas, numpy);
+        C_details -.-> D;
+
+        D{Local ML Model<br/>(e.g., Random Forest)};
+        style D fill:#f8d7da,stroke:#721c24
+
+        D -- "Normal Behavior" --> E{{Secure Local Storage<br/>(Detailed logs for audit)}};
+        style E fill:#cce5ff,stroke:#004085
+        
+        D -- "Malicious Behavior Detected" --> F[Generate Alert Summary];
+    end
+
+    %% -- Backend Server --
+    subgraph Backend Server
+        direction LR
+        G(FastAPI Backend Server) --> H(Alerting Dashboard<br/>(React, HTML/CSS));
+        style G fill:#d1ecf1,stroke:#0c5460
+    end
+
+    %% -- Data Flow from Endpoint to Server (Privacy Preserving) --
+    F -- "<b>Sends Minimal Summary ONLY:</b><br/>- Session ID<br/>- Alert ID<br/>- Severity<br/>- Reason" --> G;
+
+    %% -- Final Output and Session End --
+    H -- "Displays Real-time Warning" --> I[User / Security Team];
+    I --> J[Session Ends<br/>- Logout Time Recorded];
+    E --> J;
+18/08/25, 4:48 pm - Prachi IT-C: mermaid ai search kr na
+18/08/25, 4:48 pm - Prachi IT-C: ani diagram generate krun de
+18/08/25, 4:51 pm - Sakshi Rane: <Media omitted>
+18/08/25, 4:51 pm - Sakshi Rane: pro trial gheyla sangtal
+18/08/25, 4:52 pm - Prachi IT-C: tuzi pn limit sampli ka
+18/08/25, 4:52 pm - Sakshi Rane: ha
+21/08/25, 1:35 pm - Prachi IT-C: Deepali Deshpande chya cabin mdhee jaun bgh te ek sir basta te ahe ka nhi tevdha bghyachaaa
+21/08/25, 1:35 pm - Prachi IT-C: jashil ka?
+21/08/25, 1:36 pm - Sakshi Rane: Tyachya cabin madhe kute sir bastat
+21/08/25, 1:37 pm - Prachi IT-C: te project coordinator tikde ch bastat aataa
+21/08/25, 1:38 pm - Sakshi Rane: bgte
+21/08/25, 1:44 pm - Prachi IT-C: haa
+21/08/25, 1:44 pm - Prachi IT-C: sangshil mala
+21/08/25, 2:01 pm - Sakshi Rane: Aahet
+22/08/25, 12:29 pm - Sakshi Rane: <Media omitted>
+22/08/25, 1:37 pm - Sakshi Rane: gray and white simple clean resume
+24/08/25, 8:34 pm - Prachi IT-C: Aga aayush chya frnd kde ahe os cha cp toh ekda bghte me aaplya ma'am ne sangitla ahe tasach ahe ka nhi tee
+24/08/25, 8:38 pm - Prachi IT-C: Ani mazya eka frnd cha pn bhetla ahee
+24/08/25, 8:39 pm - Prachi IT-C: Tula takte me tohh
+24/08/25, 8:41 pm - Prachi IT-C: <Media omitted>
+24/08/25, 8:41 pm - Prachi IT-C: <Media omitted>
+24/08/25, 9:13 pm - Sakshi Rane: Ok
+24/08/25, 9:13 pm - Sakshi Rane: Ekda bagun gheu aani kahi changes vagere karyache astil tar karu
+24/08/25, 9:30 pm - Prachi IT-C: Hoooo
+24/08/25, 9:30 pm - Prachi IT-C: Tu hai bghj
+26/08/25, 11:07 pm - Sakshi Rane: You deleted this message
+26/08/25, 11:50 pm - Sakshi Rane: To code c++ madhe aahe aplyala c madhe pahije
+26/08/25, 11:50 pm - Sakshi Rane: Mi kadla aahe c madhe output pan pahil aahe correct yet aahe
+27/08/25, 9:45 am - Prachi IT-C: Acha thik aheee
+27/08/25, 9:45 am - Prachi IT-C: Ani khiii extra add karta ala tr te pn bghh
+27/08/25, 9:45 am - Prachi IT-C: Me sandyakali bghte
+27/08/25, 9:15 pm - Sakshi Rane: Tu tuzya friend ch ghetl os tyana pan jayshree maam nahi na nahitar tila samjel
+27/08/25, 9:20 pm - Prachi IT-C: Nhiii
+27/08/25, 9:20 pm - Prachi IT-C: Jayshree ma'am tr viit chya aahe
+27/08/25, 9:20 pm - Sakshi Rane: Ha
+27/08/25, 11:20 pm - Prachi IT-C: udya chale ka clg la?
+27/08/25, 11:23 pm - Sakshi Rane: Ha
+27/08/25, 11:23 pm - Prachi IT-C: Lab la jashil ka os chy...?
+27/08/25, 11:24 pm - Sakshi Rane: Ha
+27/08/25, 11:24 pm - Prachi IT-C: Ani ma'am ne cp badal vicharla mg...??
+27/08/25, 11:25 pm - Sakshi Rane: Sangte mi
+27/08/25, 11:25 pm - Sakshi Rane: Ka ga
+27/08/25, 11:25 pm - Prachi IT-C: Agaa bakiche kuthe yenar ahe udyaa
+27/08/25, 11:25 pm - Prachi IT-C: Aayush pn nhi ahee Me pn nhi ahee
+27/08/25, 11:25 pm - Prachi IT-C: Tuch asel
+27/08/25, 11:25 pm - Prachi IT-C: Lavanya yenar nhi ig
+27/08/25, 11:25 pm - Sakshi Rane: Ag ti marks ghalvel ga <This message was edited>
+27/08/25, 11:26 pm - Sakshi Rane: Aadhi ch cgpa kiti imp aahe tula mahiti aahe
+27/08/25, 11:26 pm - Prachi IT-C: Brr bghhh
+27/08/25, 11:26 pm - Sakshi Rane: Mala nahi vatat ti gheyil udya khup absent asnar
+27/08/25, 11:26 pm - Prachi IT-C: Bakiche group wale kuthe gele mg...??
+27/08/25, 11:26 pm - Prachi IT-C: Boli tr
+27/08/25, 11:27 pm - Prachi IT-C: Kay mhitii
+27/08/25, 11:27 pm - Sakshi Rane: Kay mahiti mante
+27/08/25, 11:27 pm - Prachi IT-C: Asa nko snagu gg😂
+27/08/25, 11:27 pm - Prachi IT-C: Marel ti saglyanchi
+27/08/25, 11:27 pm - Sakshi Rane: Mg
+27/08/25, 11:27 pm - Prachi IT-C: Te ekda group la vichar
+27/08/25, 11:28 pm - Prachi IT-C: Ghari gele sangun de
+28/08/25, 11:50 am - Prachi IT-C: konta group aala ka purna?
+28/08/25, 11:51 am - Sakshi Rane: Nahi
+28/08/25, 11:51 am - Prachi IT-C: clg la nhi ala ka koni avdha?
+28/08/25, 11:52 am - Sakshi Rane: Nahi
+28/08/25, 3:17 pm - Sakshi Rane: aik na
+28/08/25, 3:17 pm - Prachi IT-C: Bolna
+28/08/25, 3:17 pm - Sakshi Rane: learner vierp madhe feedback madhe tula dist aahe ka ga
+28/08/25, 3:17 pm - Prachi IT-C: Nhi naaa
+28/08/25, 3:17 pm - Prachi IT-C: Tula..m??
+28/08/25, 3:17 pm - Sakshi Rane: mala factuaty not a lot dist aahe
+28/08/25, 3:18 pm - Sakshi Rane: <Media omitted>
+28/08/25, 3:19 pm - Sakshi Rane: tula as dist aahe ka
+28/08/25, 3:22 pm - Prachi IT-C: Hooo
+28/08/25, 3:31 pm - Prachi IT-C: <Media omitted>
+28/08/25, 3:31 pm - Sakshi Rane: feedback madhe ja aani course feedback madhe ja aani procedd kar
+28/08/25, 3:31 pm - Prachi IT-C: kela n
+28/08/25, 3:32 pm - Prachi IT-C: hech tr yeta ahe
+28/08/25, 3:32 pm - Sakshi Rane: tu institute feedback madhe geli aahe
+28/08/25, 3:33 pm - Prachi IT-C: <Media omitted>
+28/08/25, 3:33 pm - Sakshi Rane: ho same
+28/08/25, 3:38 pm - Prachi IT-C: mg?
+28/08/25, 3:39 pm - Sakshi Rane: Dear All,
+
+All the students are hereby informed that an Orientation Program will be conducted by Smartbridge for the following industry-certified courses which they are providing Free of Cost with Certification:
+
+Google Cloud Computing Fundamentals – Google
+
+Google Cloud Generative AI – Google
+
+ServiceNow System Administrator – ServiceNow
+
+Generative AI – IBM
+
+Machine Learning with TensorFlow – Google
+
+Cyber Security Analyst – IBM
+
+The orientation aims to provide students with an overview of the course structure, learning outcomes, and career opportunities in these domains.
+
+Details of the Orientation Program:
+
+Date & Time: Today ,28/8/2025 at 3.00 pm to 4.00 pm
+
+Mode/Platform: Join Zoom Meeting https://us02web.zoom.us/j/84306105753?pwd=tZ1bVMkZSUwwKJklvKfr2UhJNiJ2ts.1 
+
+Meeting ID: 843 0610 5753  Passcode: 362796
+
+Target Audience:SY,TY,B.tech students from all the Departments
+
+All students SY and TY  of the Department of IT Must enroll for any of  the above courses are encouraged to attend the session without fail. AS WE ARE MAKING IT COMPULSORY AS A PART OF FOR EDI PROJECT
+
+Warm regards,
+28/08/25, 3:39 pm - Sakshi Rane: hya meeting la join Zali ka tu
+28/08/25, 3:40 pm - Prachi IT-C: ho
+28/08/25, 9:40 pm - Sakshi Rane: Sp cha draft submit kela aahe k apan
+28/08/25, 9:43 pm - Prachi IT-C: Ai plag ahee tyalaaa
+28/08/25, 9:43 pm - Prachi IT-C: Sirana takla hotha me
+29/08/25, 10:46 am - Prachi IT-C: feedback disto ahee
+29/08/25, 10:46 am - Prachi IT-C: deun de
+03/09/25, 1:50 pm - Sakshi Rane: Chat madhe rol no takyache aahet ka ga
+03/09/25, 1:50 pm - Prachi IT-C: present kelyvr taku
+03/09/25, 1:50 pm - Sakshi Rane: Ok
+03/09/25, 1:58 pm - Prachi IT-C: zale na lecture?
+03/09/25, 1:58 pm - Sakshi Rane: Yesss..
+03/09/25, 4:38 pm - Prachi IT-C: SIH sathi aamhi group bghat hotho tr tu interested ahe ka tu?
+03/09/25, 4:39 pm - Sakshi Rane: Ag maza group zala aahe
+03/09/25, 4:39 pm - Prachi IT-C: SIH sathi?
+03/09/25, 4:40 pm - Sakshi Rane: Ha
+03/09/25, 4:50 pm - Prachi IT-C: tujya kde ajun koni olkhicha ahe ka?
+03/09/25, 4:51 pm - Sakshi Rane: Nahi ga
+04/09/25, 12:55 pm - Prachi IT-C: Assignment number konti ahe g he?
+04/09/25, 12:56 pm - Sakshi Rane: 7
+04/09/25, 12:56 pm - Prachi IT-C: 6th kay Hothi?
+04/09/25, 12:56 pm - Sakshi Rane: Producer consumer
+04/09/25, 12:56 pm - Prachi IT-C: 5th kay Hothi?
+04/09/25, 12:56 pm - Sakshi Rane: Thread
+04/09/25, 12:57 pm - Prachi IT-C: ti tr 4th cha part a b hotha na
+04/09/25, 12:57 pm - Prachi IT-C: ?
+04/09/25, 12:57 pm - Sakshi Rane: Nahi
+04/09/25, 12:58 pm - Sakshi Rane: Google classroom bg ekda
+04/09/25, 12:58 pm - Prachi IT-C: deadline ahe ka tyachi?
+04/09/25, 12:59 pm - Prachi IT-C: ani OS chya cp chi file pn share kr na
+04/09/25, 9:56 pm - Sakshi Rane: Sp assignment send kar ga
+09/09/25, 12:43 pm - Prachi IT-C: aaga tee CC sathi khi certificate course karyacha ka?
+09/09/25, 3:16 pm - Sakshi Rane: Ha te AWS certificate maam ni mail kelela
+10/09/25, 8:47 am - Prachi IT-C: Achaa
+10/09/25, 8:47 am - Prachi IT-C: Mg cp nhi ahe ka cc sathi??
+10/09/25, 8:49 am - Sakshi Rane: Aahe
+10/09/25, 8:49 am - Sakshi Rane: Certificate la 10 marks aahet
+10/09/25, 8:49 am - Prachi IT-C: Bhaiii malaa acr mhante nhi ahe cp
+10/09/25, 8:49 am - Prachi IT-C: Cc sathi
+10/09/25, 8:49 am - Prachi IT-C: 😭
+10/09/25, 8:49 am - Prachi IT-C: Ti mala hai boli
+10/09/25, 8:49 am - Sakshi Rane: Nakki nahi mahiti maam la vichryala lagel
+10/09/25, 8:50 am - Prachi IT-C: CP manun mam ne te poster ad course sangitla ahe na
+10/09/25, 9:01 am - Sakshi Rane: Ha mg nasel cp
+11/09/25, 12:26 pm - Prachi IT-C: confirm nhi te
+11/09/25, 12:26 pm - Prachi IT-C: tech8
+11/09/25, 12:26 pm - Prachi IT-C: bara zala phase -1 ready hotha
+11/09/25, 12:26 pm - Prachi IT-C: vachloo
+11/09/25, 12:26 pm - Prachi IT-C: 😂
+11/09/25, 12:29 pm - Prachi IT-C: error yet ahee
+11/09/25, 12:29 pm - Prachi IT-C: run kartanaa
+11/09/25, 12:29 pm - Sakshi Rane: Nahi
+11/09/25, 12:29 pm - Prachi IT-C: mala g
+11/09/25, 12:34 pm - Prachi IT-C: bari na tu?
+11/09/25, 12:34 pm - Sakshi Rane: Ka
+11/09/25, 12:34 pm - Sakshi Rane: Kay zal
+11/09/25, 12:35 pm - Prachi IT-C: vichrteee
+11/09/25, 12:35 pm - Sakshi Rane: Ha
+11/09/25, 12:35 pm - Prachi IT-C: group vr react krte fkta, mala vatla khi zala tula
+11/09/25, 12:35 pm - Sakshi Rane: Nhi ga
+11/09/25, 12:43 pm - Prachi IT-C: <Media omitted>
+14/09/25, 7:44 pm - Sakshi Rane: OS cha survey paper koni kela aahe ka bg na
+14/09/25, 7:44 pm - Sakshi Rane: Reference sathi
+14/09/25, 7:44 pm - Sakshi Rane: Aani ppt pan
+14/09/25, 9:10 pm - Prachi IT-C: aiak na
+14/09/25, 9:10 pm - Prachi IT-C: survey paper mdhe kay kay takyacha hotha?
+14/09/25, 9:10 pm - Sakshi Rane: <Media omitted>
+14/09/25, 9:11 pm - Sakshi Rane: Paper ch solution limitations
+14/09/25, 9:11 pm - Sakshi Rane: Pan each paper ch kas takyach samjat nahiye
+14/09/25, 9:11 pm - Prachi IT-C: <Media omitted>
+14/09/25, 9:11 pm - Prachi IT-C: ha paper bgh
+14/09/25, 9:11 pm - Prachi IT-C: hyani tr saglaa takla bhai
+14/09/25, 9:12 pm - Prachi IT-C: aga tyachi ppt banavyachi na
+14/09/25, 9:12 pm - Prachi IT-C: ek intro slide asel ani ek Literature review wali
+14/09/25, 9:12 pm - Sakshi Rane: Each one 3 papers pahije
+14/09/25, 9:13 pm - Sakshi Rane: Udya free aahe ka udya sagle milun ppt banu
+14/09/25, 9:14 pm - Sakshi Rane: Process scheduling algorithm tar apla pan topic aahe
+14/09/25, 9:14 pm - Prachi IT-C: 5 nahi 5*3 - 15
+14/09/25, 9:14 pm - Sakshi Rane: Kay
+14/09/25, 9:14 pm - Prachi IT-C: each 3 papers
+ppt mdhee one intro slide 
+15 papers
+14/09/25, 9:14 pm - Prachi IT-C: each 3 gheyache papers
+14/09/25, 9:14 pm - Sakshi Rane: .
+14/09/25, 9:15 pm - Prachi IT-C: A Survey of Real-Time Scheduling Algorithms in Operating Systems RMS, EDF, LLF, Priority-based, Hybrid schedulers.
+14/09/25, 9:15 pm - Prachi IT-C: ha ahe tyancha
+14/09/25, 9:15 pm - Sakshi Rane: Te same ch aahe ga
+14/09/25, 9:15 pm - Prachi IT-C: dusra khi taak tyatt
+14/09/25, 9:15 pm - Prachi IT-C: title vegla dee
+14/09/25, 9:15 pm - Prachi IT-C: asa khi krr
+14/09/25, 9:16 pm - Sakshi Rane: Process scheduling algorithm dete
+14/09/25, 9:16 pm - Sakshi Rane: Fakt
+14/09/25, 9:16 pm - Prachi IT-C: A survey of
+14/09/25, 9:16 pm - Sakshi Rane: Ppt sagle karu
+14/09/25, 9:17 pm - Prachi IT-C: for survey  Process Scheduling Algorithms or Deadlock Handling Strategies
+14/09/25, 9:17 pm - Prachi IT-C: for case study  Case Study of Linux OS – process management, kernel modules, system calls.
+14/09/25, 9:17 pm - Sakshi Rane: Ag tila Scopus sci che paper pahije
+14/09/25, 9:17 pm - Sakshi Rane: Ha tila apan process scheduling algorithm dila aahe
+14/09/25, 9:30 pm - Prachi IT-C: hmmm
+14/09/25, 9:30 pm - Prachi IT-C: ha bhetil bgh na ekdaa
+15/09/25, 10:47 pm - Sakshi Rane: Canva chi link share kar na teva keleli tashi
+15/09/25, 10:48 pm - Prachi IT-C: br
+15/09/25, 10:59 pm - Prachi IT-C: me paper chi link ani pdf share kele bghun ghe
+15/09/25, 11:20 pm - Prachi IT-C: kasha kele download papers?
+15/09/25, 11:20 pm - Prachi IT-C: web science che?
+15/09/25, 11:21 pm - Sakshi Rane: Hot aahe
+15/09/25, 11:21 pm - Sakshi Rane: Scopus chech bg
+15/09/25, 11:25 pm - Prachi IT-C: okayy
+16/09/25, 10:05 am - Sakshi Rane: OS chya ppt madhe literature review table madhe karyach ka paragraph
+16/09/25, 10:54 am - Prachi IT-C: Table mdhech krtooo naa
+16/09/25, 11:03 am - Sakshi Rane: Column mg Kay Kay pahije topic name, author, publication, year, problem, solution of problem, performance evaluation, limitations
+16/09/25, 11:03 am - Sakshi Rane: Yevd sagl table madhe jamel ka
+16/09/25, 11:04 am - Prachi IT-C: Ek table banaun bghu ka?
+16/09/25, 11:04 am - Prachi IT-C: Mgg toch copy paste kr Hava tr
+16/09/25, 11:04 am - Sakshi Rane: <Media omitted>
+16/09/25, 11:05 am - Sakshi Rane: hech templete gheych ka
+16/09/25, 11:05 am - Prachi IT-C: Toh paryntaa baki slides tak tu intro ani 1st page
+16/09/25, 11:05 am - Prachi IT-C: Ha chalel
+16/09/25, 11:05 am - Prachi IT-C: Asa pn midsem ahe
+16/09/25, 11:05 am - Sakshi Rane: He template tya link madhe gheta yeil ka
+16/09/25, 11:06 am - Prachi IT-C: PowerPoint mdhech edit kr naa
+16/09/25, 11:06 am - Prachi IT-C: Link share krun
+16/09/25, 11:07 am - Prachi IT-C: https://1drv.ms/p/c/ace98b6f1ef9c337/EXXwai6cDrdJr33vp1BtoBcBdPXt8ct6qLG_qlqx8cdduw?e=o5Tl8W
+16/09/25, 11:07 am - Prachi IT-C: Delete krun taaku ka  bakicha?
+16/09/25, 11:07 am - Sakshi Rane: Ha
+16/09/25, 11:14 am - Prachi IT-C: Table mdhe nhi basat g sagla
+16/09/25, 11:14 am - Prachi IT-C: Paragraph mdhech takyacha ka?
+16/09/25, 11:15 am - Sakshi Rane: Tech na
+16/09/25, 11:15 am - Sakshi Rane: Kay karyach
+16/09/25, 11:15 am - Sakshi Rane: Ka author publication year nako takyala
+16/09/25, 11:16 am - Sakshi Rane: Topic name problem solution performance evaluation limitations
+16/09/25, 11:16 am - Prachi IT-C: Ha chalel , publication nhi sangitla ka takyala?
+16/09/25, 11:17 am - Sakshi Rane: Nahi
+16/09/25, 11:17 am - Prachi IT-C: Thik ahe mggg
+16/09/25, 11:18 am - Prachi IT-C: Taku hech
+16/09/25, 11:18 am - Prachi IT-C: pn content basel ka
+16/09/25, 11:18 am - Prachi IT-C: tyachyat?
+16/09/25, 3:43 pm - Prachi IT-C: ppt mdhe nkii LR ch takyacha hotha na?
+16/09/25, 3:43 pm - Prachi IT-C: konakadna tri ppt ghee
+16/09/25, 3:43 pm - Prachi IT-C: reference sathii
+16/09/25, 3:44 pm - Sakshi Rane: Pratham chya group la ekda vichar na
+16/09/25, 3:46 pm - Prachi IT-C: Riddhi la vichar na tuu, me  thoda baher ah33
+16/09/25, 8:14 pm - Sakshi Rane: Udya CC ch aahe ka ga kahi
+16/09/25, 8:15 pm - Prachi IT-C: Udyaa lab ahe ka tichi?🫠
+16/09/25, 8:15 pm - Sakshi Rane: Ha na
+16/09/25, 8:16 pm - Prachi IT-C: 🤦‍♀️🤦‍♀️
+16/09/25, 8:16 pm - Prachi IT-C: Parat presentation ch bolat basel
+16/09/25, 8:16 pm - Sakshi Rane: Nahi mala nahi vatat
+16/09/25, 8:16 pm - Sakshi Rane: Tut madhech ghetil
+16/09/25, 8:16 pm - Sakshi Rane: Tila online madhe kahi Kam navt manun get hoti
+16/09/25, 8:16 pm - Prachi IT-C: Tut kdhii ahe?
+16/09/25, 8:17 pm - Prachi IT-C: Tula kasa mhtii😂😂
+16/09/25, 8:17 pm - Sakshi Rane: Fri
+16/09/25, 8:17 pm - Prachi IT-C: Achaa
+17/09/25, 11:16 am - Sakshi Rane: Data security in cloud computing, fault tolerance, security issues  how to handle
+17/09/25, 6:01 pm - Prachi IT-C: Lab zali hothi ka gaa batch 2 chi OS chi?
+17/09/25, 6:09 pm - Sakshi Rane: Nahi
+17/09/25, 6:09 pm - Sakshi Rane: Zali
+17/09/25, 6:10 pm - Prachi IT-C: Ma'am aalya hothya ka??
+17/09/25, 6:10 pm - Sakshi Rane: Nahi
+19/09/25, 10:26 am - Prachi IT-C: <Media omitted>
+19/09/25, 10:47 am - Prachi IT-C: #include <stdio.h>
+
+struct Mnemonic {
+    char name[10];
+    char opcode[5];
+    int length;
+};
+
+struct Symbol {
+    char name[10];
+    int address;
+};
+
+int main() {
+    // Mnemonic Opcode Table
+    struct Mnemonic mnemonicTable[] = {
+        {"MOVER", "04", 1},
+        {"MOVEM", "05", 1},
+        {"ADD", "01", 1}
+    };
+    int mCount = sizeof(mnemonicTable) / sizeof(mnemonicTable[0]);
+
+    // Symbol Table
+    struct Symbol symbolTable[] = {
+        {"NEXT", 2000},
+        {"ONG", 3000},
+        {"TERM", 4000}
+    };
+    int sCount = sizeof(symbolTable) / sizeof(symbolTable[0]);
+
+    // Print Mnemonic Opcode Table
+    printf("Mnemonic Opcode Table:\n");
+    printf("Mnemonic\tOpcode\tLength\n");
+    for (int i = 0; i < mCount; i++) {
+        printf("%s\t\t%s\t%d\n", mnemonicTable[i].name, mnemonicTable[i].opcode, mnemonicTable[i].length);
+    }
+
+    // Print Symbol Table
+    printf("\nSymbol Table:\n");
+    printf("Symbol\tAddress\n");
+    for (int i = 0; i < sCount; i++) {
+        printf("%s\t%d\n", symbolTable[i].name, symbolTable[i].address);
+    }
+
+    return 0;
+}
+19/09/25, 11:35 am - Sakshi Rane: #include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+#define MAX 20
+
+// Structure for mnemonic/opcode table
+typedef struct {
+    char mnemonic[10];
+    int opcode;
+    int length;
+} OPTAB;
+
+// Structure for symbol table
+typedef struct {
+    char symbol[10];
+    int address;
+} SYMTAB;
+
+int main() {
+    int i, n1, n2;
+    OPTAB optab[MAX];
+    SYMTAB symtab[MAX];
+
+    // Input OPTAB
+    printf("Enter number of mnemonics in OPTAB: ");
+    scanf("%d", &n1);
+
+    for (i = 0; i < n1; i++) {
+        printf("\nEnter mnemonic, opcode (int), length: ");
+        scanf("%s %d %d", optab[i].mnemonic, &optab[i].opcode, &optab[i].length);
+    }
+
+    // Input SYMTAB
+    printf("\nEnter number of symbols in SYMTAB: ");
+    scanf("%d", &n2);
+
+    for (i = 0; i < n2; i++) {
+        printf("\nEnter symbol and address: ");
+        scanf("%s %d", symtab[i].symbol, &symtab[i].address);
+    }
+
+    // Display OPTAB
+    printf("\nMnemonic Table (OPTAB):\n");
+    printf("---------------------------------\n");
+    printf("Mnemonic\tOpcode\tLength\n");
+    printf("---------------------------------\n");
+    for (i = 0; i < n1; i++) {
+        printf("%s\t\t%02d\t%d\n", optab[i].mnemonic, optab[i].opcode, optab[i].length);
+    }
+
+    // Display SYMTAB
+    printf("\nSymbol Table (SYMTAB):\n");
+    printf("---------------------------------\n");
+    printf("Symbol\t\tAddress\n");
+    printf("---------------------------------\n");
+    for (i = 0; i < n2; i++) {
+        printf("%s\t\t%d\n", symtab[i].symbol, symtab[i].address);
+    }
+
+    return 0;
+}
+19/09/25, 11:36 am - Prachi IT-C: <Media omitted>
+19/09/25, 12:20 pm - Prachi IT-C: Real-Time Language Translation Using Cloud AI
+19/09/25, 12:25 pm - Prachi IT-C: https://www.figma.com/design/FjFJATyTJtBCdNbYL0HDH8/Untitled?node-id=1-844&t=C7jKkAHvLnMjnROz-1
+19/09/25, 2:35 pm - Sakshi Rane: <Media omitted>
+23/09/25, 10:52 am - Sakshi Rane: Te AWS ch registration kartana username Kay taklel ga apan
+23/09/25, 10:56 am - Prachi IT-C: Nav ch takla hothaaa
+26/09/25, 10:17 am - Sakshi Rane: Cp aani ha update kel aahe ka sp ch
+26/09/25, 10:18 am - Sakshi Rane: Send kar na
+26/09/25, 10:44 pm - Prachi IT-C: Tuzi attendance nhi lagli ka?? SP  chya lab chi??
+26/09/25, 10:51 pm - Sakshi Rane: Nahi na
+26/09/25, 10:57 pm - Prachi IT-C: brrr , me udya cp paper pathavte rollno sobat
+26/09/25, 10:57 pm - Prachi IT-C: hava te
+26/09/25, 10:57 pm - Prachi IT-C: tr*
+26/09/25, 10:57 pm - Sakshi Rane: Ha
+26/09/25, 10:58 pm - Sakshi Rane: Kas zal hackathon
+26/09/25, 10:58 pm - Prachi IT-C: thik hotha gg
+27/09/25, 2:09 pm - Sakshi Rane: Kuldeep la send karti ka ga plz...
+27/09/25, 2:09 pm - Prachi IT-C: Agaa ajun update nhi kela
+27/09/25, 2:09 pm - Prachi IT-C: Don't worry krte meee
+27/09/25, 2:10 pm - Sakshi Rane: Tula tyani punishment work dilel ka ga
+27/09/25, 2:17 pm - Prachi IT-C: hooo
+27/09/25, 2:17 pm - Prachi IT-C: kela hotha me
+03/10/25, 10:24 am - Prachi IT-C: <Media omitted>
+03/10/25, 11:26 am - Sakshi Rane: <Media omitted>
+03/10/25, 11:26 am - Sakshi Rane: convert this paper in below format
+03/10/25, 11:26 am - Sakshi Rane: <Media omitted>
+15/10/25, 12:12 pm - Prachi IT-C: <Media omitted>
+16/10/25, 11:34 pm - Prachi IT-C: udya clg la yenar ahess ka?
+16/10/25, 11:35 pm - Sakshi Rane: Ha
+16/10/25, 11:35 pm - Sakshi Rane: Tu
+16/10/25, 11:36 pm - Prachi IT-C: hoo
+17/10/25, 10:46 am - Sakshi Rane: <Media omitted>
+17/10/25, 10:54 am - Prachi IT-C: <Media omitted>
+19/10/25, 5:54 pm - Sakshi Rane: Sp chi assignment sendkar na
+19/10/25, 5:54 pm - Sakshi Rane: Lab madhe keli hoti ti
+19/10/25, 5:54 pm - Sakshi Rane: Macro ka Kay aahe na ti
+19/10/25, 6:18 pm - Prachi IT-C: Haaa
+19/10/25, 6:18 pm - Prachi IT-C: <Media omitted>
+19/10/25, 6:18 pm - Sakshi Rane: Thank you
+28/10/25, 12:55 pm - Sakshi Rane: Udya CC maam la Kay dhakvyach aahe ga
+28/10/25, 1:05 pm - Prachi IT-C: Assessment ch khii boli ka ti?
+28/10/25, 1:06 pm - Sakshi Rane: Nahi yaar
+28/10/25, 1:06 pm - Sakshi Rane: Fakt assignment dhakyache tila
+28/10/25, 1:06 pm - Sakshi Rane: Tuza course zala ka complete
+28/10/25, 1:06 pm - Prachi IT-C: Presentation ahee yrrr
+28/10/25, 1:06 pm - Prachi IT-C: Nhii naa
+28/10/25, 1:06 pm - Prachi IT-C: Tuza
+28/10/25, 1:07 pm - Sakshi Rane: Thoda rahilay
+28/10/25, 1:07 pm - Prachi IT-C: Tuu aali kaa?
+28/10/25, 1:07 pm - Sakshi Rane: OS ch na
+28/10/25, 1:07 pm - Sakshi Rane: Ha
+28/10/25, 1:07 pm - Prachi IT-C: Cc pn n
+28/10/25, 1:07 pm - Sakshi Rane: Tu aali
+28/10/25, 1:07 pm - Sakshi Rane: Ha
+28/10/25, 1:07 pm - Prachi IT-C: Hoo
+28/10/25, 1:07 pm - Prachi IT-C: Cc chi ma'am tr veglich chali
+28/10/25, 1:07 pm - Sakshi Rane: Ha na
+28/10/25, 1:07 pm - Sakshi Rane: OS ch karu aaj
+28/10/25, 1:08 pm - Sakshi Rane: Ppt
+28/10/25, 1:08 pm - Sakshi Rane: Pan ppt ch karyachi aahe ka maam ni kahi sangital nahi
+28/10/25, 1:38 pm - Prachi IT-C: kayyy mhitii te
+28/10/25, 1:38 pm - Prachi IT-C: vicharvaa lagel konalaa tri
+28/10/25, 1:39 pm - Sakshi Rane: ha
+28/10/25, 1:53 pm - Prachi IT-C: Karyachi ahe
+28/10/25, 2:05 pm - Sakshi Rane: Ok
+30/10/25, 11:11 am - Prachi IT-C: Ma'am aali ka?
+30/10/25, 11:13 am - Sakshi Rane: Mi nahi gele ajun clg la
+31/10/25, 10:02 am - Prachi IT-C: Chaitanya cha call alela ka?
+31/10/25, 10:02 am - Prachi IT-C: parat?
+31/10/25, 10:03 am - Sakshi Rane: Nahi
+31/10/25, 10:03 am - Prachi IT-C: mg toh yenar ahe ka nhi?
+31/10/25, 10:03 am - Sakshi Rane: Nahi vatat
+31/10/25, 10:04 am - Prachi IT-C: brr mg  jr toh nhi ala tr sangu maam laa ki ek member nhi ahe aamcha next Friday la ghya asa
+31/10/25, 10:04 am - Prachi IT-C: kevha online
+31/10/25, 10:04 am - Sakshi Rane: Ok
+31/10/25, 10:04 am - Sakshi Rane: Baghu
+31/10/25, 10:04 am - Prachi IT-C: asa pn kantal aalaa aaj dyacha
+31/10/25, 10:04 am - Prachi IT-C: 😂😭
+31/10/25, 10:26 am - Sakshi Rane: Lab la nahi yenar ka
+31/10/25, 10:32 am - Prachi IT-C: Yeteee naa
+31/10/25, 10:32 am - Prachi IT-C: Aali clg laa
+31/10/25, 10:55 am - Prachi IT-C: sakshi tu ek question kadun thev
+31/10/25, 10:55 am - Prachi IT-C: toh anagha la vicharyala lav
+31/10/25, 10:55 am - Sakshi Rane: Mi shantanu la vichrayla sangital aahe
+31/10/25, 10:56 am - Prachi IT-C: okkk thik
+31/10/25, 3:28 pm - Sakshi Rane: Photo send kar ga
+31/10/25, 8:16 pm - Sakshi Rane: .
+31/10/25, 8:21 pm - Prachi IT-C: 
+31/10/25, 8:21 pm - Prachi IT-C: <Media omitted>
+31/10/25, 8:21 pm - Prachi IT-C: <Media omitted>
+31/10/25, 8:21 pm - Prachi IT-C: <Media omitted>
+31/10/25, 8:21 pm - Prachi IT-C: <Media omitted>
+31/10/25, 8:21 pm - Prachi IT-C: <Media omitted>
+31/10/25, 8:21 pm - Prachi IT-C: <Media omitted>

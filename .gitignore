@@ -3,3 +3,39 @@
 venv/
 env/
 ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE files (PyCharm)
+.idea/
+.vscode/
+*.iml
+
+# Private data files (YOUR CHAT FILES - IMPORTANT!)
+WhatsApp Chat with *.txt
+*.txt
+
+# Alternative: If you want to keep other txt files but exclude WhatsApp chats:
+# WhatsApp Chat with Disha.txt
+# WhatsApp Chat with Prachi IT-C.txt
+# WhatsApp Chat with Prathavita.txt
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
